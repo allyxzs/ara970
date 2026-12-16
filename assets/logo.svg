@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="12" fill="#f1e8cf"/>
+  <clipPath id="circulo"><circle cx="96" cy="96" r="72"/></clipPath>
+  <g clip-path="url(#circulo)">
+    <rect x="24" y="24" width="48" height="48" fill="#558b2f"/>
+    <rect x="72" y="24" width="48" height="48" fill="#aed581"/>
+    <rect x="120" y="24" width="48" height="48" fill="#558b2f"/>
+    <rect x="24" y="72" width="48" height="48" fill="#aed581"/>
+    <rect x="72" y="72" width="48" height="48" fill="#558b2f"/>
+    <rect x="120" y="72" width="48" height="48" fill="#6d4c41"/>
+    <rect x="24" y="120" width="48" height="48" fill="#558b2f"/>
+    <rect x="72" y="120" width="48" height="48" fill="#6d4c41"/>
+    <rect x="120" y="120" width="48" height="48" fill="#aed581"/>
+  </g>
+  <circle cx="96" cy="96" r="72" fill="none" stroke="#6d8f3f" stroke-width="6"/>
+  <g transform="rotate(-32 96 96)">
+    <rect x="96" y="91" width="72" height="10" rx="5" fill="#546e7a"/>
+    <circle cx="126" cy="96" r="8" fill="#37474f" stroke="#b0bec5" stroke-width="3"/>
+    <circle cx="156" cy="96" r="8" fill="#37474f" stroke="#b0bec5" stroke-width="3"/>
+  </g>
+  <circle cx="96" cy="96" r="13" fill="#37474f" stroke="#b0bec5" stroke-width="4"/>
+</svg>
