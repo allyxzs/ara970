@@ -1,0 +1,84 @@
+{
+  "largura": 4,
+  "altura": 3,
+  "celulaHa": 2.5,
+  "meta_umidade_pct": 32,
+  "meta_nutriente_ppm": 40,
+  "dose_base_kg_ha": 180,
+  "preco_insumo_kg": 4.5,
+  "incerteza_pct": 15,
+  "celulas": [
+    {
+      "linha": 0,
+      "coluna": 0,
+      "umidadePct": 24,
+      "nutrientePpm": 18
+    },
+    {
+      "linha": 0,
+      "coluna": 1,
+      "umidadePct": 28,
+      "nutrientePpm": 27
+    },
+    {
+      "linha": 0,
+      "coluna": 2,
+      "umidadePct": 32,
+      "nutrientePpm": 36
+    },
+    {
+      "linha": 0,
+      "coluna": 3,
+      "umidadePct": 36,
+      "nutrientePpm": 45
+    },
+    {
+      "linha": 1,
+      "coluna": 0,
+      "umidadePct": 22,
+      "nutrientePpm": 23
+    },
+    {
+      "linha": 1,
+      "coluna": 1,
+      "umidadePct": 26,
+      "nutrientePpm": 32
+    },
+    {
+      "linha": 1,
+      "coluna": 2,
+      "umidadePct": 30,
+      "nutrientePpm": 41
+    },
+    {
+      "linha": 1,
+      "coluna": 3,
+      "umidadePct": 34,
+      "nutrientePpm": 50
+    },
+    {
+      "linha": 2,
+      "coluna": 0,
+      "umidadePct": 20,
+      "nutrientePpm": 28
+    },
+    {
+      "linha": 2,
+      "coluna": 1,
+      "umidadePct": 24,
+      "nutrientePpm": 37
+    },
+    {
+      "linha": 2,
+      "coluna": 2,
+      "umidadePct": 28,
+      "nutrientePpm": 46
+    },
+    {
+      "linha": 2,
+      "coluna": 3,
+      "umidadePct": 32,
+      "nutrientePpm": 55
+    }
+  ]
+}
